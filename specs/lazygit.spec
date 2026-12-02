@@ -4,7 +4,7 @@
 
 Name:    lazygit
 # renovate: datasource=github-releases depName=jesseduffield/lazygit
-Version: 0.66.3
+Version: 0.67.0
 Release: 1%{?dist}
 Summary: simple terminal UI for git commands
 
